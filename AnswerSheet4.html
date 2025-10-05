@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เฉลยแบบฝึกหัด Chapter4- เลนส์สายตาและอุปกรณ์ (ฉบับสมบูรณ์)</title>
+    
+    <!-- Script for MathJax Configuration -->
+    <script>
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+          }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #343a40;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+        .main-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 25px 35px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .problem-container {
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 4px solid #563D7C;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #563D7C;
+            border-bottom: 2px solid #563D7C;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .question {
+            background-color: #e9ecef;
+            padding: 15px 20px;
+            border-left: 5px solid #563D7C;
+            margin: 20px 0;
+            font-style: italic;
+            color: #495057;
+            border-radius: 0 5px 5px 0;
+        }
+        .solution-box {
+            background-color: #fdfdfd;
+            padding: 20px;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        .final-answer {
+            background-color: #e6ffed;
+            padding: 15px 20px;
+            border-left: 5px solid #28a745;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #155724;
+            border-radius: 0 5px 5px 0;
+        }
+        .principle {
+            display: block;
+            font-weight: bold;
+            color: #c82333;
+            margin-bottom: 10px;
+        }
+        mjx-container {
+            text-align: center !important;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>เฉลยฉบับสมบูรณ์: เลนส์สายตาและอุปกรณ์เชิงแสง</h1>
+
+        <!-- Example Problem 1 -->
+        <div class="problem-container">
+            <h2>ตัวอย่าง: กำลังของเลนส์สายตา</h2>
+            <div class="question">
+                <p><b>ก) สายตาสั้น:</b> มองไกลสุดได้ 2.5 m ควรใช้คอนแทคเลนส์ชนิดใด กำลังเท่าใด?</p>
+                <p><b>ข) สายตายาว:</b> มองใกล้สุดได้ 60 cm ต้องการอ่านหนังสือที่ระยะ 25 cm ควรใช้เลนส์ชนิดใด กำลังเท่าใด?</p>
+            </div>
+            <div class="solution-box">
+                <p><b>ก) แก้ปัญหาสายตาสั้น:</b></p>
+                <span class="principle">หลักการ:</span> ต้องการมองวัตถุที่ระยะอนันต์ ($s = \infty$) ให้ชัด โดยเลนส์ต้องสร้างภาพเสมือนที่ระยะไกลสุดที่มองเห็น (far point) คือ $s' = -2.5$ m.
+                <p>$$ \frac{1}{f} = \frac{1}{s} + \frac{1}{s'} = \frac{1}{\infty} + \frac{1}{-2.5} = -0.4 $$</p>
+                <p>กำลังของเลนส์ ($P$) คือส่วนกลับของความยาวโฟกัสในหน่วยเมตร: $P = \frac{1}{f} = -0.4$ D. ความยาวโฟกัสเป็นลบ แสดงว่าเป็น **เลนส์เว้า**.</p>
+                
+                <p><b>ข) แก้ปัญหาสายตายาว:</b></p>
+                <span class="principle">หลักการ:</span> ต้องการมองวัตถุที่ระยะ 25 cm ($s = +0.25$ m) ให้ชัด โดยเลนส์ต้องสร้างภาพเสมือนที่ระยะใกล้สุดที่มองเห็น (near point) คือ $s' = -60$ cm ($=-0.6$ m).
+                <p>$$ \frac{1}{f} = \frac{1}{s} + \frac{1}{s'} = \frac{1}{0.25} + \frac{1}{-0.6} = 4 - 1.67 = 2.33 $$</p>
+                <p>กำลังของเลนส์ $P = +2.33$ D. ความยาวโฟกัส $f = \frac{1}{2.33} \approx +0.429$ m หรือ 42.9 cm. โฟกัสเป็นบวก แสดงว่าเป็น **เลนส์นูน**.</p>
+            </div>
+            <div class="final-answer">
+                <p>ก) เลนส์เว้า, กำลัง -0.4 ไดออปเตอร์</p>
+                <p>ข) เลนส์นูน, ความยาวโฟกัส 42.9 cm, กำลัง +2.33 ไดออปเตอร์</p>
+            </div>
+        </div>
+        
+        <!-- Example Problem 2 -->
+        <div class="problem-container">
+            <h2>ตัวอย่าง: กล้องจุลทรรศน์</h2>
+            <div class="question">
+                <p>กล้องจุลทรรศน์มีระยะห่างเลนส์ $L = 23.0$ cm, โฟกัสเลนส์ใกล้ตา $f_e = 2.50$ cm, โฟกัสเลนส์ใกล้วัตถุ $f_o = 0.40$ cm จงหากำลังขยายมากที่สุด</p>
+            </div>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> กำลังขยายเชิงมุม ($M$) ของกล้องจุลทรรศน์ คำนวณจากผลคูณของกำลังขยายของเลนส์ใกล้วัตถุ ($m_o$) และกำลังขยายของเลนส์ใกล้ตา ($M_e$). สำหรับกำลังขยายสูงสุด (ภาพสุดท้ายเกิดที่ระยะ 25 cm) เราใช้สูตร:
+                $$ M \approx \left(-\frac{L}{f_o}\right) \left(\frac{25 \text{ cm}}{f_e}\right) $$
+                <p>$$ M = \left(-\frac{23.0}{0.40}\right) \left(\frac{25}{2.50}\right) = (-57.5)(10) = -575 $$</p>
+                <p>เครื่องหมายลบแสดงว่าภาพสุดท้ายเป็นภาพหัวกลับ</p>
+            </div>
+            <div class="final-answer">กำลังขยายมากที่สุดของกล้องจุลทรรศน์คือ 575 เท่า (ภาพหัวกลับ)</div>
+        </div>
+
+        <!-- Example Problem 3 -->
+        <div class="problem-container">
+            <h2>ตัวอย่าง: กล้องโทรทรรศน์</h2>
+            <div class="question">
+                <p>กล้องโทรทรรศน์ที่ภูเขาพาโนมาร์มีกระจกเว้าใกล้วัตถุรัศมีความโค้ง 46 m และเลนส์ใกล้ตามีความยาวโฟกัส 1.25 cm จงหากำลังขยาย</p>
+            </div>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> กำลังขยายเชิงมุม ($M$) ของกล้องโทรทรรศน์คือ $M = -\frac{f_o}{f_e}$.
+                <p><b>ความยาวโฟกัสของกระจกใกล้วัตถุ ($f_o$):</b></p>
+                <p>$$ f_o = \frac{R}{2} = \frac{46 \text{ m}}{2} = 23 \text{ m} = 2300 \text{ cm} $$</p>
+                <p><b>คำนวณกำลังขยาย:</b></p>
+                <p>$$ M = -\frac{f_o}{f_e} = -\frac{2300 \text{ cm}}{1.25 \text{ cm}} = -1840 $$</p>
+            </div>
+            <div class="final-answer">กำลังขยายของกล้องนี้คือ 1840 เท่า (ภาพหัวกลับ)</div>
+        </div>
+
+        <!-- Divider -->
+        <hr style="margin: 40px 0; border: 1px solid #563D7C;">
+        <h1>เฉลยแบบฝึกหัด</h1>
+        
+        <!-- All numbered problems -->
+        <div class="problem-container">
+            <h2>1. แก้ไขสายตาของนายเอ</h2>
+            <div class="solution-box">
+                <p>นายเอมองใกล้กว่า 50 cm ไม่ชัด แสดงว่ามีภาวะ **สายตายาว** (Hyperopia). ต้องแก้ไขด้วย **เลนส์นูน**.</p>
+                <p>ต้องการมองวัตถุที่ 25 cm ($s=0.25$ m) โดยให้เกิดภาพเสมือนที่จุดใกล้สุดของเขา ($s'=-0.50$ m).</p>
+                <p>$$ P = \frac{1}{f} = \frac{1}{s} + \frac{1}{s'} = \frac{1}{0.25} + \frac{1}{-0.50} = 4 - 2 = +2 \text{ D} $$</p>
+                <p>$$ f = \frac{1}{P} = \frac{1}{2} = +0.5 \text{ m} = 50 \text{ cm} $$</p>
+            </div>
+            <div class="final-answer">สายตายาว, ใช้เลนส์นูน, ความยาวโฟกัส 50 cm, กำลังเลนส์ +2 ไดออปเตอร์</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>2. แก้ไขสายตาของนายบี</h2>
+            <div class="solution-box">
+                <p>นายบีมองไกลกว่า 150 cm ไม่ชัด แสดงว่ามีภาวะ **สายตาสั้น** (Myopia). ต้องแก้ไขด้วย **เลนส์เว้า**.</p>
+                <p>ต้องการมองวัตถุที่ระยะอนันต์ ($s=\infty$) โดยให้เกิดภาพเสมือนที่จุดไกลสุดของเขา ($s'=-1.50$ m).</p>
+                <p>$$ P = \frac{1}{f} = \frac{1}{\infty} + \frac{1}{-1.50} \approx -0.67 \text{ D} $$</p>
+                <p>$$ f = -1.50 \text{ m} = -150 \text{ cm} $$</p>
+            </div>
+            <div class="final-answer">สายตาสั้น, ใช้เลนส์เว้า, ความยาวโฟกัส -150 cm, กำลังเลนส์ -0.67 ไดออปเตอร์</div>
+        </div>
+        
+        <div class="problem-container">
+            <h2>3. แก้ไขสายตาของนักศึกษา</h2>
+            <div class="solution-box">
+                <p>เหมือนกับข้อ 1 แต่จุดใกล้สุดคือ 60 cm. เป็น **สายตายาว** ใช้ **เลนส์นูน**.</p>
+                <p>ต้องการมองวัตถุที่ 25 cm ($s=0.25$ m) ให้เกิดภาพเสมือนที่ $s'=-0.60$ m.</p>
+                <p>$$ P = \frac{1}{f} = \frac{1}{0.25} + \frac{1}{-0.60} = 4 - 1.67 = +2.33 \text{ D} $$</p>
+                <p>$$ f = \frac{1}{2.33} \approx +0.429 \text{ m} = 42.9 \text{ cm} $$</p>
+            </div>
+            <div class="final-answer">เลนส์นูน, ความยาวโฟกัส 42.9 cm, กำลังเลนส์ +2.33 ไดออปเตอร์</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>4. แว่นขยาย</h2>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> แว่นขยายให้กำลังขยายเชิงมุมมากที่สุด เมื่อสร้างภาพเสมือนที่จุดใกล้สุดของสายตาปกติ ($s' = -25$ cm).
+                <p><b>หาตำแหน่งวางวัตถุ ($s$):</b> $f=+5.00$ cm.</p>
+                <p>$$ \frac{1}{s} = \frac{1}{f} - \frac{1}{s'} = \frac{1}{5.00} - \frac{1}{-25} = \frac{5+1}{25} = \frac{6}{25} \implies s = \frac{25}{6} \approx 4.17 \text{ cm} $$</p>
+                <p><b>หากำลังขยาย ($M$):</b></p>
+                <p>$$ M = 1 + \frac{25}{f} = 1 + \frac{25}{5} = 6 $$</p>
+            </div>
+            <div class="final-answer">วางห่างวัตถุ $\frac{25}{6}$ cm, กำลังขยาย 6 เท่า</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>5. การเลือกเลนส์กล้อง</h2>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> สำหรับวัตถุที่อยู่ไกล ($s_o \gg f$) ภาพจะเกิดใกล้กับจุดโฟกัส ($s_i \approx f$). กำลังขยาย $m = \frac{h_i}{h_o} \approx -\frac{f}{s_o}$. เราต้องหา $f$ ที่ทำให้ขนาดภาพ ($h_i$) พอดีกับขนาดฟิล์ม.
+                <p><b>a) ถ่ายตึก:</b> วัตถุสูง $h_o = 240$ m ที่ระยะ $s_o = 600$ m. ต้องการให้ภาพพอดีกับฟิล์มด้านสูง $h_i = 36$ mm = 0.036 m.</p>
+                <p>$$ |m| = \frac{h_i}{h_o} = \frac{0.036}{240} = 0.00015 $$</p>
+                <p>$$ f \approx |m| \times s_o = 0.00015 \times 600 \text{ m} = 0.09 \text{ m} = 90 \text{ mm} $$</p>
+                <p>เลนส์ที่ใกล้เคียงที่สุดคือ **85 mm**.</p>
+                <p><b>b) ถ่ายสะพาน:</b> วัตถุยาว $h_o = 9.6$ m ที่ระยะ $s_o = 40$ m. ต้องการให้ภาพพอดีกับฟิล์มด้านยาว $h_i = 36$ mm = 0.036 m.</p>
+                <p>$$ |m| = \frac{h_i}{h_o} = \frac{0.036}{9.6} = 0.00375 $$</p>
+                <p>$$ f \approx |m| \times s_o = 0.00375 \times 40 \text{ m} = 0.15 \text{ m} = 150 \text{ mm} $$</p>
+                <p>เลนส์ที่ใกล้เคียงที่สุดคือ **135 mm**.</p>
+            </div>
+            <div class="final-answer">a) 85 mm, b) 135 mm</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>6. ระยะโฟกัสของกล้อง</h2>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> ใช้สมการเลนส์บาง $ \frac{1}{f} = \frac{1}{s} + \frac{1}{s'} $ เพื่อหาระยะวัตถุ ($s$) ที่สอดคล้องกับระยะภาพ ($s'$) แต่ละค่า.
+                <p><b>เมื่อ $s' = 200.0$ mm (ระยะใกล้สุด):</b></p>
+                <p>$$ \frac{1}{200.0} = \frac{1}{s} + \frac{1}{200.0} \implies \frac{1}{s} = 0 \implies s = \infty $$</p>
+                <p><b>เมื่อ $s' = 208.2$ mm (ระยะไกลสุด):</b></p>
+                <p>$$ \frac{1}{s} = \frac{1}{200.0} - \frac{1}{208.2} = \frac{208.2 - 200.0}{200.0 \times 208.2} = \frac{8.2}{41640} $$</p>
+                <p>$$ s = \frac{41640}{8.2} \approx 5078 \text{ mm} \approx 5.1 \text{ m} $$</p>
+            </div>
+            <div class="final-answer">ระยะวัตถุที่ปรับได้คือตั้งแต่ 5.1 m ถึงระยะอนันต์</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>7. กล้องโทรทรรศน์ (โจทย์ 1)</h2>
+            <div class="solution-box">
+                <p><b>a) กำลังขยายเชิงมุม ($M$):</b> สำหรับการมองเห็นที่สบายตา</p>
+                <p>$$ M = -\frac{f_o}{f_e} = -\frac{95.0 \text{ cm}}{15.0 \text{ cm}} \approx -6.33 $$</p>
+                <p><b>b) ความสูงของภาพ (ที่เกิดจากเลนส์ใกล้วัตถุ):</b></p>
+                <p>มุมที่วัตถุทำกับเลนส์: $ \alpha \approx \tan(\alpha) = \frac{h_o}{s_o} = \frac{60.0 \text{ m}}{3000 \text{ m}} = 0.02 $ เรเดียน.</p>
+                <p>ความสูงของภาพที่ระนาบโฟกัสของเลนส์ใกล้วัตถุ: $ h_i = f_o \times \alpha = 95.0 \text{ cm} \times 0.02 = 1.90 \text{ cm} $</p>
+            </div>
+            <div class="final-answer">a) -6.33 เท่า, b) 1.90 cm</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>8. กล้องโทรทรรศน์ (โจทย์ 2)</h2>
+            <div class="solution-box">
+                <p><b>กำลังขยาย ($M$):</b> สำหรับการมองเห็นที่สบายตา</p>
+                <p>$$ M = -\frac{f_o}{f_e} = -\frac{82 \text{ cm}}{2.8 \text{ cm}} \approx -29.3 $$</p>
+                <p><b>ความยาวกล้อง ($L$):</b> คือระยะห่างระหว่างเลนส์ทั้งสอง</p>
+                <p>$$ L = f_o + f_e = 82 + 2.8 = 84.8 \text{ cm} $$</p>
+            </div>
+            <div class="final-answer">กำลังขยายประมาณ -29 เท่า, ความยาวกล้องประมาณ 85 cm</div>
+        </div>
+
+        <div class="problem-container">
+            <h2>9. กล้องโทรทรรศน์ (โจทย์ 3)</h2>
+            <div class="solution-box">
+                <p><b>หาความยาวโฟกัสเลนส์ใกล้ตา ($f_e$):</b> สำหรับการส่องแบบสบายตา $L = f_o + f_e$.</p>
+                <p>$$ 82.0 = 78.5 + f_e \implies f_e = 82.0 - 78.5 = 3.5 \text{ cm} $$</p>
+                <p><b>หากำลังขยาย ($M$):</b></p>
+                <p>$$ M = -\frac{f_o}{f_e} = -\frac{78.5}{3.5} \approx -22.4 $$</p>
+            </div>
+            <div class="final-answer">กำลังขยายประมาณ -22 เท่า</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
+

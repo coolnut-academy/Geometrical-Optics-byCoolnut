@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เฉลยแบบฝึกหัดฟิสิกส์ฉบับสมบูรณ์ Chapter2 - การหักเหของแสง</title>
+    
+    <!-- Script for MathJax Configuration -->
+    <script>
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+          }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #343a40;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+        .main-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 25px 35px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .problem-container {
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 4px solid #007bff;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .question {
+            background-color: #e9ecef;
+            padding: 15px 20px;
+            border-left: 5px solid #007bff;
+            margin: 20px 0;
+            font-style: italic;
+            color: #495057;
+            border-radius: 0 5px 5px 0;
+        }
+        .solution-box {
+            background-color: #fdfdfd;
+            padding: 20px;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        .final-answer {
+            background-color: #e6ffed;
+            padding: 15px 20px;
+            border-left: 5px solid #28a745;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #155724;
+            border-radius: 0 5px 5px 0;
+        }
+        .principle {
+            display: block;
+            font-weight: bold;
+            color: #c82333;
+            margin-bottom: 10px;
+        }
+        mjx-container {
+            text-align: center !important;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>เฉลยแบบฝึกหัดฉบับสมบูรณ์: การหักเหและการสะท้อนของแสง</h1>
+
+        <!-- Example Problem -->
+        <div class="problem-container">
+            <h2>ตัวอย่าง: การหักเหที่ผิวโค้ง</h2>
+            <div class="question">
+                <p>(ก) ปลาทองอยู่ในอ่างทรงกลม ($n_{\text{นำ้}}=1.33$) รัศมี 20.0 cm ปลาอยู่ห่างจากผนัง 10.0 cm จะมองเห็นปลาห่างจากผนังเท่าไร?</p>
+                <p>(ข) หากเป็นตู้ปลาใสผิวเรียบ จะมองเห็นปลาห่างจากผนังเท่าไร?</p>
+            </div>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span>
+                <p>เราใช้สมการการเกิดภาพบนผิวโค้ง: $$ \frac{n_1}{s} + \frac{n_2}{s'} = \frac{n_2 - n_1}{R} $$</p>
+                <p><b>(ก) อ่างทรงกลม:</b> แสงเดินทางจากน้ำ ($n_1=1.33$) ออกสู่อากาศ ($n_2=1.00$) ผ่านผิวเว้า ดังนั้น $R = -20.0 \text{ cm}$.</p>
+                <p>$$ \frac{1.33}{10.0} + \frac{1.00}{s'} = \frac{1.00 - 1.33}{-20.0} \implies 0.133 + \frac{1}{s'} = 0.0165 $$</p>
+                <p>$$ \frac{1}{s'} = 0.0165 - 0.133 = -0.1165 \implies s' \approx -8.58 \text{ cm} $$</p>
+                <p><b>(ข) ตู้ปลาผิวเรียบ:</b> สำหรับผิวเรียบ $R \to \infty$ ทำให้เทอม $\frac{n_2 - n_1}{R} \to 0$ สมการจึงกลายเป็น:</p>
+                <p>$$ s' = -s \left( \frac{n_2}{n_1} \right) = -10.0 \left( \frac{1.00}{1.33} \right) \approx -7.52 \text{ cm} $$</p>
+            </div>
+            <div class="final-answer">
+                <p>(ก) มองเห็นปลาอยู่ที่ระยะ 8.58 cm (เป็นภาพเสมือน)</p>
+                <p>(ข) มองเห็นปลาอยู่ที่ระยะ 7.52 cm</p>
+            </div>
+        </div>
+
+        <!-- Problem 1 -->
+        <div class="problem-container">
+            <h2>1. คุณสมบัติของแสงเลเซอร์</h2>
+            <div class="solution-box">
+                <p><b>A. ความถี่ของแสง ($f$):</b> ใช้ความสัมพันธ์ $c = f\lambda_0$</p>
+                <p>$$ f = \frac{c}{\lambda_0} = \frac{3 \times 10^8 \text{ m/s}}{632.8 \times 10^{-9} \text{ m}} \approx 4.74 \times 10^{14} \text{ Hz} $$</p>
+                <p><b>B. ความยาวคลื่นในแก้ว ($\lambda$):</b> ใช้ $\lambda = \lambda_0 / n$</p>
+                <p>$$ \lambda = \frac{632.8 \text{ nm}}{1.50} \approx 422 \text{ nm} $$</p>
+                <p><b>C. อัตราเร็วในแก้ว ($v$):</b> ใช้ $v = c / n$</p>
+                <p>$$ v = \frac{3 \times 10^8 \text{ m/s}}{1.50} = 2.0 \times 10^8 \text{ m/s} $$</p>
+            </div>
+             <div class="final-answer">A: $4.74 \times 10^{14}$ Hz, B: 422 nm, C: $2.0 \times 10^8$ m/s</div>
+        </div>
+        
+        <!-- Problem 2 -->
+        <div class="problem-container">
+            <h2>2. มุมของดวงอาทิตย์ที่นักดำน้ำเห็น</h2>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> กฎของสเนลล์ใช้มุมเทียบกับเส้นแนวฉาก มุมที่เห็นเทียบกับผิวน้ำ $45^\circ$ หมายถึงมุมหักเห $\theta_2 = 90^\circ - 45^\circ = 45^\circ$.
+                <p>$$ n_1 \sin(\theta_1) = n_2 \sin(\theta_2) \implies 1.00 \times \sin(\theta_1) = 1.333 \times \sin(45^\circ) $$</p>
+                <p>$$ \sin(\theta_1) = 1.333 \times 0.7071 \approx 0.9426 \implies \theta_1 = \arcsin(0.9426) \approx 70.5^\circ $$</p>
+                <p>มุมจริงเทียบกับผิวน้ำ = $90^\circ - \theta_1 = 90^\circ - 70.5^\circ = 19.5^\circ$.</p>
+            </div>
+            <div class="final-answer">มุมจริงของดวงอาทิตย์เทียบกับผิวน้ำคือ 19.5°</div>
+        </div>
+
+        <!-- Problem 3 -->
+        <div class="problem-container">
+            <h2>3. ความสูงของถังน้ำ</h2>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> มุมตกกระทบ $\theta_1 = 90^\circ - 28^\circ = 62^\circ$. ใช้สเนลล์หา $\theta_2$ แล้วใช้ตรีโกณมิติหาความสูง $h$.
+                <p>$$ 1.00 \times \sin(62^\circ) = 1.333 \times \sin(\theta_2) \implies \theta_2 \approx 41.48^\circ $$</p>
+                <p>จากรูป $\tan(\theta_2) = \frac{\text{เส้นผ่านศูนย์กลาง}}{h}$</p>
+                <p>$$ h = \frac{3.00 \text{ m}}{\tan(41.48^\circ)} \approx 3.39 \text{ m} $$</p>
+            </div>
+            <div class="final-answer">ความสูงของถังคือ 3.39 m</div>
+        </div>
+        
+        <!-- Problem 4 -->
+        <div class="problem-container">
+            <h2>4. การเลื่อนขนานของลำแสง</h2>
+            <div class="solution-box">
+                <span class="principle">หลักการ:</span> หามุมหักเห $\theta_2$ แล้วใช้สูตรการเลื่อนขนาน $d = \frac{t \sin(\theta_1 - \theta_2)}{\cos(\theta_2)}$.
+                <p>$$ 1.00 \sin(30^\circ) = 1.5 \sin(\theta_2) \implies \theta_2 = \arcsin\left(\frac{0.5}{1.5}\right) \approx 19.47^\circ $$</p>
+                <p>$$ d = \frac{2.00 \text{ cm} \times \sin(30^\circ - 19.47^\circ)}{\cos(19.47^\circ)} = \frac{2.00 \times \sin(10.53^\circ)}{\cos(19.47^\circ)} \approx 0.388 \text{ cm} $$</p>
+            </div>
+            <div class="final-answer">แสงที่ทะลุผ่านจะห่างจากแนวเดิมเป็นระยะ 0.388 cm</div>
+        </div>
+
+        <!-- Problem 5 -->
+        <div class="problem-container">
+            <h2>5. การหักเหผ่านชั้นตัวกลาง</h2>
+            <div class="solution-box">
+                <p><b>หา $\theta$ (อากาศ $\to$ น้ำมัน):</b></p>
+                <p>$$ n_{\text{อากาศ}} \sin(\theta) = n_{\text{น้ำมัน}} \sin(20.0^\circ) \implies 1.00 \sin(\theta) = 1.48 \times 0.3420 \implies \theta \approx 30.4^\circ $$</p>
+                <p><b>หา $\theta'$ (น้ำมัน $\to$ น้ำ):</b></p>
+                <p>$$ n_{\text{น้ำมัน}} \sin(20.0^\circ) = n_{\text{น้ำ}} \sin(\theta') \implies 1.48 \times 0.3420 = 1.33 \sin(\theta') \implies \theta' \approx 22.3^\circ $$</p>
+            </div>
+            <div class="final-answer">$\theta = 30.4^\circ$ และ $\theta' = 22.3^\circ$</div>
+        </div>
+
+        <!-- Problem 6 -->
+        <div class="problem-container">
+            <h2>6. แสงผ่านปริซึม</h2>
+            <div class="solution-box">
+                <p><b>A. มุมหักเหที่ผิวซ้าย ($\theta_2$):</b> $1.00 \sin(75^\circ) = 1.458 \sin(\theta_2) \implies \theta_2 \approx 41.5^\circ$</p>
+                <p><b>B. มุมตกกระทบที่ผิวขวา ($\theta_3$):</b> $A = \theta_2 + \theta_3 \implies 60^\circ = 41.5^\circ + \theta_3 \implies \theta_3 = 18.5^\circ$</p>
+                <p><b>C. มุมหักเหที่ผิวขวา ($\theta_4$):</b> $1.458 \sin(18.5^\circ) = 1.00 \sin(\theta_4) \implies \theta_4 \approx 27.6^\circ$</p>
+                <p><b>D. มุมเบี่ยงเบน ($\delta$):</b> $\delta = (\theta_1 + \theta_4) - A = (75^\circ + 27.6^\circ) - 60^\circ = 42.6^\circ$</p>
+            </div>
+            <div class="final-answer">A: 41.5°, B: 18.5°, C: 27.6°, D: 42.6°</div>
+        </div>
+
+        <!-- Problem 7 -->
+        <div class="problem-container">
+            <h2>7. เงื่อนไขไม่เกิดการสะท้อนกลับหมด</h2>
+             <div class="solution-box">
+                <span class="principle">หลักการ:</span> การสะท้อนกลับหมดจะไม่เกิดเมื่อมุมตกกระทบที่ผิวขวา ($\theta_3$) น้อยกว่ามุมวิกฤต ($\theta_c$).
+                <p>1. <b>หามุมวิกฤต:</b> $\sin(\theta_c) = \frac{1.00}{1.50} \implies \theta_c \approx 41.8^\circ$.</p>
+                <p>2. <b>ตั้งเงื่อนไข:</b> $\theta_3 < 41.8^\circ$.</p>
+                <p>3. <b>หาเงื่อนไขของ $\theta_2$:</b> $A = \theta_2 + \theta_3 \implies \theta_2 = 60^\circ - \theta_3$. ดังนั้น $\theta_2 > 60^\circ - 41.8^\circ = 18.2^\circ$.</p>
+                <p>4. <b>หาเงื่อนไขของ $\theta_1$:</b> $\sin(\theta_1) = 1.50 \sin(\theta_2) > 1.50 \sin(18.2^\circ) \approx 0.4685$.</p>
+                <p>$$ \theta_1 > \arcsin(0.4685) \implies \theta_1 > 27.9^\circ $$</p>
+            </div>
+            <div class="final-answer">มุมตกกระทบต้องมากกว่า 27.9°</div>
+        </div>
+        
+        <!-- Problem 8 -->
+        <div class="problem-container">
+            <h2>8. มุมสูงสุดสำหรับ Total Internal Reflection</h2>
+             <div class="solution-box">
+                <span class="principle">หลักการ:</span> ที่มุม $\theta$ สูงสุด จะทำให้มุมตกกระทบที่ผนังด้านข้าง ($\theta_{\text{ผนัง}}$) เท่ากับมุมวิกฤต ($\theta_c$) พอดี.
+                <p>1. <b>หามุมวิกฤต:</b> $\sin(\theta_c) = \frac{1.00}{1.36} \implies \theta_c \approx 47.3^\circ$.</p>
+                <p>2. <b>หา $\theta_2$:</b> จากเรขาคณิต $\theta_2 + \theta_c = 90^\circ \implies \theta_2 = 90^\circ - 47.3^\circ = 42.7^\circ$.</p>
+                <p>3. <b>หา $\theta_{\text{max}}$:</b> $1.00 \sin(\theta_{\text{max}}) = 1.36 \sin(\theta_2) = 1.36 \sin(42.7^\circ) \approx 0.922$.</p>
+                <p>$$ \theta_{\text{max}} = \arcsin(0.922) \approx 67.2^\circ $$</p>
+            </div>
+            <div class="final-answer">มุม $\theta$ ที่มีค่ามากที่สุดคือ 67.2°</div>
+        </div>
+
+        <!-- Problem 9 -->
+        <div class="problem-container">
+            <h2>9. จำนวนการสะท้อนกลับหมดในแท่งวัตถุ</h2>
+            <div class="solution-box">
+                <p>1. <b>หามุมหักเห $\theta_2$:</b> $1.00 \sin(50^\circ) = 1.48 \sin(\theta_2) \implies \theta_2 \approx 31.17^\circ$.</p>
+                <p>2. <b>หาระยะทางแนวนอนต่อการสะท้อนหนึ่งครั้ง (L):</b></p>
+                <p>$$ L = \frac{\text{ความหนา}}{\tan(\theta_2)} = \frac{3.10 \text{ mm}}{\tan(31.17^\circ)} \approx 5.12 \text{ mm} $$</p>
+                <p>3. <b>หาจำนวนครั้ง:</b></p>
+                <p>$$ \text{จำนวน} = \frac{\text{ความยาวทั้งหมด}}{L} = \frac{420 \text{ mm}}{5.12 \text{ mm}} \approx 82.03 $$</p>
+            </div>
+            <div class="final-answer">จำนวนการสะท้อนกลับหมดคือ 82 ครั้ง</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
